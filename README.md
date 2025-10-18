@@ -4,11 +4,11 @@ un script de python para generar imagenes con ruido perlin y espirales fibonacci
 
 ### funciones
 
-- genera paletas de colores al azar, o si le das un color base, crea una paleta que combine.
+- genera paletas de colores al azar, o si le das un color base, crea una paleta que combine
 - también le puedes pasar tu propia paleta de colores si quieres. la idea de esta funcion esta basada en las paletas de colores de coolors.co, para que puedas copiar y pegar la ultima parte de la url
-- usa ruido perlin pa que las formas se vean más orgánicas.
-- le puedes cambiar el tamaño del pixel, para que quede más o menos abstracto.
-- puedes cambiarle el ancho y el alto a la imagen.
+- usa ruido perlin para que las formas se vean más orgánicas
+- le puedes cambiar el tamaño del pixel, para que quede más o menos abstracto
+- puedes cambiarle el ancho y el alto a la imagen
 
 ### como se usa
 
